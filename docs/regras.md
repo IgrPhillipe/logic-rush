@@ -1,5 +1,11 @@
 # Regras
 
+## A história
+
+O jogador é um inventor que enfrenta a própria criação: uma IA com falhas chamada Equal.
+
+Em um mundo movido pela inovação em inteligência artificial, o projeto “Equal” deveria ser uma obra-prima da tecnologia com comportamento humano. Porém, um erro crítico na programação do sistema de equivalência lógica fez com que ela passasse a enxergar o mundo de forma distorcida.
+
 ## Visão Geral da Gameplay
 
 A experiência é inspirada em “party games” de alta intensidade e conta com dois modos: História, com diálogos, e Competitivo, com ranking. No modo Competitivo, a dificuldade aumenta a cada ciclo concluído.
@@ -9,7 +15,7 @@ A experiência é inspirada em “party games” de alta intensidade e conta com
 ### Cartas da Memória:
 
 - Vire cartas para encontrar símbolos equivalentes antes que o tempo acabe.
-- Cada par errado custa uma vida.
+- Cada par errado custa uma vida. Se o tempo acabar, perde-se uma vida e a fase recomeça.
 
 ### Circuitos Emaranhados (Labirinto):
 
@@ -20,6 +26,7 @@ A experiência é inspirada em “party games” de alta intensidade e conta com
 
 - Encare a IA diretamente enquanto ela lança cubos com proposições lógicas contra você.
 - Clique na resposta correta antes que o tempo acabe: primeiro Verdadeiro ou Falso, depois a equivalência lógica.
+- Cada acerto causa dano à Equal. Cada erro ou tempo esgotado custa uma vida.
 
 ## Sistema de Vidas
 

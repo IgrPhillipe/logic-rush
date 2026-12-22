@@ -2,6 +2,8 @@
 
 Jogo de equivalência lógica com cartas de memória, um labirinto de portas lógicas, uma batalha contra chefe e um placar ao vivo.
 
+Projeto das disciplinas Lógica para Computação e Programação Imperativa e Funcional.
+
 ## Funcionalidades
 
 - Cartas de memória com símbolos equivalentes
