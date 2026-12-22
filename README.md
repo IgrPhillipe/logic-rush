@@ -1,42 +1,36 @@
 # Logic Rush
 
-Logic Rush é um jogo rápido focado em desafios constantes de equivalência lógica.
-Os jogadores assumem o papel de um inventor enfrentando sua própria criação: uma IA com falhas chamada Equal.
+Jogo de equivalência lógica com cartas de memória, um labirinto de portas lógicas, uma batalha contra chefe e um placar ao vivo.
 
-## A história
+## Funcionalidades
 
-Em um mundo movido pela inovação em inteligência artificial, o projeto “Equal” deveria ser uma obra-prima da tecnologia com comportamento humano.
-Porém, um erro crítico na programação do sistema de equivalência lógica fez com que ela passasse a enxergar o mundo de forma distorcida.
+- Cartas de memória com símbolos equivalentes
+- Labirinto bloqueado por portas lógicas
+- Batalha contra a IA Equal e seus cubos lógicos
+- Modo História com diálogos e modo Competitivo com ranking
+- Vidas compartilhadas entre as fases, recuperadas com combos
+- Placar ao vivo em janela separada
+
+## Tecnologias
+
+- **Frontend:** C99, Raylib
+- **Tooling:** Make
 
 ## Como Rodar
 
-### macOS
+Requer Git, Make, compilador C e Raylib. No Windows, seguir a [instalação](docs/windows.md).
 
 ```bash
-# Instalar Raylib (uma vez)
-brew install raylib
-
-# Compilar e executar
+git clone git@github.com:IgrPhillipe/logic-rush.git
+cd logic-rush
+brew install raylib # só no macOS
 make run
 ```
 
-## A equipe
+Mais detalhes: [regras e vidas](docs/regras.md), [placar ao vivo](docs/placar.md) e [guia estético](GUIA_ESTETICO.md).
 
-### PROGRAMADORES
+## Equipe e Papéis
 
-- Afonso Araujo
-- Lucas Gabriel
-- André Montenegro
-- Pedro Lima
-- Igor Aragão
-- Vitor Emmanuel
-- Williams Pontes
-
-### DIRETOR DE ARTE
-
-- Breno Gabriel
-
-### TRILHA SONORA
-
-- André Montenegro -> Sound cloud>: https://on.soundcloud.com/5YUaTmZ4KEe4fumDuo
-- Gabriel Alves -> Sound cloud: https://soundcloud.com/prodcreativowav  Spotify: https://open.spotify.com/intl-pt/artist/4V48gcTOCJZYrWPtnzd77Q?si=WSN_B0UQSCisZaTPpDnicQ
+- **Programadores:** Afonso Araujo, Lucas Gabriel, André Montenegro, Pedro Lima, Igor Aragão, Vitor Emmanuel, Williams Pontes
+- **Diretor de arte:** Breno Gabriel
+- **Trilha sonora:** André Montenegro ([SoundCloud](https://on.soundcloud.com/5YUaTmZ4KEe4fumDuo)), Gabriel Alves ([SoundCloud](https://soundcloud.com/prodcreativowav), [Spotify](https://open.spotify.com/intl-pt/artist/4V48gcTOCJZYrWPtnzd77Q?si=WSN_B0UQSCisZaTPpDnicQ))
