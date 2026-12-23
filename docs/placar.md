@@ -8,7 +8,8 @@ O Logic Rush inclui um **visualizador de placar independente** que pode rodar em
 - Detecta automaticamente quando uma nova partida termina e o `.dat` é atualizado
 - Exibe flash **"ATUALIZADO!"** e anima a nova entrada
 - Indicador **"AO VIVO"** pulsante confirma que o monitoramento está ativo
-- **F11** = tela cheia (**Ctrl+F** no macOS) · **ESC** = fechar
+- **F11** = tela cheia (**Ctrl+F** no macOS)
+- **ESC** = fechar
 - Rodar a partir da raiz do repositório, onde ficam `logicRushRanking.dat` e `assets/`
 
 ## Como usar no Windows
